@@ -504,6 +504,9 @@
   @media (prefers-reduced-motion: reduce){
     *{transition:none!important;scroll-behavior:auto!important}
   }
+  /* Cliente final não vê a aba Entregas: só aparece no modo #entregas (uso do Luan). */
+  .app-switch{display:none!important}
+  html.entregas .app-switch{display:block!important}
 </style>
 </head>
 <body>
