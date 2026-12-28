@@ -527,6 +527,22 @@
     background:linear-gradient(135deg,rgba(255,213,77,.18),rgba(255,82,82,.12));color:#fff8e1}
   .festas strong{display:block;font-size:1.15rem;color:#ffd54d}
   .festas span{font-size:.95rem;line-height:1.45}
+
+  /* Tema fim de ano v2 */
+  .luzes{display:flex;justify-content:space-between;padding:2px 6px 0;margin-bottom:10px}
+  .luzes i{width:9px;height:9px;border-radius:50%;display:block;animation:piscar 1.6s infinite alternate}
+  .luzes i:nth-child(4n+1){background:#ffd54d;box-shadow:0 0 12px 3px rgba(255,213,77,.8)}
+  .luzes i:nth-child(4n+2){background:#ff5252;box-shadow:0 0 12px 3px rgba(255,82,82,.8);animation-delay:.4s}
+  .luzes i:nth-child(4n+3){background:#40c4ff;box-shadow:0 0 12px 3px rgba(64,196,255,.8);animation-delay:.8s}
+  .luzes i:nth-child(4n){background:#69f0ae;box-shadow:0 0 12px 3px rgba(105,240,174,.8);animation-delay:1.2s}
+  @keyframes piscar{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.15)}}
+  .neve{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .neve i{position:absolute;top:-10px;background:#fff;border-radius:50%;opacity:.85;animation:cair linear infinite}
+  @keyframes cair{to{transform:translateY(640px) translateX(24px)}}
+  .festas{background:linear-gradient(135deg,rgba(255,213,77,.28),rgba(255,82,82,.16) 55%,rgba(64,196,255,.14));
+    box-shadow:0 8px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+  .festas strong{font-size:1.35rem;letter-spacing:.01em;text-shadow:0 2px 14px rgba(255,213,77,.45)}
+  .hero h1{background:linear-gradient(92deg,#fff 55%,#ffe082);-webkit-background-clip:text;background-clip:text;color:transparent}
 </style>
 
 <style>
@@ -588,7 +604,7 @@ html.entregas .bottom-nav,html.entregas .whats-float{display:none}
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="place">Flex Embalagens · SC - SP - SFS E REGIÃO</p>
+    <div class="luzes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="neve" aria-hidden="true" id="neve"></div><p class="place">Flex Embalagens · SC - SP - SFS E REGIÃO</p>
     <h1>Embalagens para o seu comércio</h1>
     <p class="lead" id="heroLead">Sacos de lixo em rolo, sacolas e bobinas fundo estrela. Monte o pedido aqui e pague com Pix ou cartão, ou finalize pelo WhatsApp.</p>
     <div class="festas"><strong>🎄 Boas festas! ✨</strong><span>A Flex Embalagens deseja um Feliz Natal e um próspero <strong style="display:inline;font-size:inherit">2027</strong> pra você e sua família. Obrigado pela parceria!</span></div>
@@ -2372,5 +2388,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   }, {passive:true});
 })();
 </script>
+<script>(function(){var n=document.getElementById("neve");if(!n)return;for(var i=0;i<36;i++){var f=document.createElement("i");var t=2+Math.random()*4;f.style.width=t+"px";f.style.height=t+"px";f.style.left=(Math.random()*100)+"%";f.style.animationDuration=(6+Math.random()*7)+"s";f.style.animationDelay=(-Math.random()*10)+"s";n.appendChild(f);}})();</script>
 </body>
 </html>
