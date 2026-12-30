@@ -956,7 +956,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     p.opcaoCaixa = caixa.id;
     PRODUCTS.push(caixa);
   });
-  var CATS = ["Sacos de lixo","Sacolas","Bobinas","Kraft pão","Kraft lanche"];
+  var CATS = ["Sacos de lixo","Sacolas","Bobinas","Kraft pão","Kraft lanche","Descartáveis"];
 
   var cart = {};           // id -> quantidade
   var filterCat = "Todos";
@@ -1121,7 +1121,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       html += '<section><div class="cat-head"><h2>'+cat+'</h2><span class="count">'+items.length+(items.length===1?" produto":" produtos")+'</span><span class="rule"></span></div>'
         + '<div class="grid">' + items.map(cardHTML).join("") + '</div></section>';
     });
-    if(!any && (filterCat==="Kraft pão"||filterCat==="Kraft lanche") && !query){
+    if(!any && (filterCat==="Kraft pão"||filterCat==="Kraft lanche"||filterCat==="Descartáveis") && !query){
       html = '<section><div class="cat-head"><h2>'+filterCat+'</h2><span class="count">em breve</span><span class="rule"></span></div>'
         + '<div class="empty"><p class="big">Em breve</p><p>Estamos preparando esta linha. Chama no WhatsApp pra saber mais.</p></div></section>';
     } else if(!any){
